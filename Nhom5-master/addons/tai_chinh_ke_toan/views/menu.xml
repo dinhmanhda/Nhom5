@@ -1,0 +1,14 @@
+<odoo>
+
+<menuitem id="finance_root"
+name="Tai Chinh Ke Toan"/>
+
+<menuitem id="finance_fund_menu"
+name="Quan ly quy"
+parent="finance_root"/>
+
+<menuitem id="finance_transaction_menu"
+name="Thu chi"
+parent="finance_root"/>
+
+</odoo>

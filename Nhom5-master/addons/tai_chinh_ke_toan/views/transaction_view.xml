@@ -1,0 +1,19 @@
+<odoo>
+
+<record id="view_transaction_tree" model="ir.ui.view">
+<field name="name">transaction.tree</field>
+<field name="model">finance.transaction</field>
+<field name="arch" type="xml">
+
+<tree>
+<field name="name"/>
+<field name="date"/>
+<field name="amount"/>
+<field name="type"/>
+<field name="fund_id"/>
+</tree>
+
+</field>
+</record>
+
+</odoo>
